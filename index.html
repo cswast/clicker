@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookie Clicker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="clicker-section">
+      <h1>Cookie Clicker</h1>
+      <div class="stats">
+        <p class="score"><span id="score">0</span> Cookies</p>
+        <p class="sub-stat">Per Click: <span id="cpc">1</span> | Per Second: <span id="cps">0</span></p>
+      </div>
+      <button id="click-btn" class="cookie-btn">🍪</button>
+    </div>
+
+    <div class="shop-section">
+      <h2>Upgrade Shop</h2>
+      
+      <div class="shop-item">
+        <div class="item-info">
+          <h3>Better Oven</h3>
+          <p>+1 Cookie per click</p>
+          <p class="owned">Owned: <span id="click-level">0</span></p>
+        </div>
+        <button id="buy-click-btn" class="buy-btn">Cost: <span id="click-cost">15</span></button>
+      </div>
+
+      <div class="shop-item">
+        <div class="item-info">
+          <h3>Auto Baker</h3>
+          <p>+1 Cookie per second</p>
+          <p class="owned">Owned: <span id="auto-level">0</span></p>
+        </div>
+        <button id="buy-auto-btn" class="buy-btn">Cost: <span id="auto-cost">50</span></button>
+      </div>
+
+      <div class="shop-item">
+        <div class="item-info">
+          <h3>Cookie Factory</h3>
+          <p>+10 Cookies per second</p>
+          <p class="owned">Owned: <span id="factory-level">0</span></p>
+        </div>
+        <button id="buy-factory-btn" class="buy-btn">Cost: <span id="factory-cost">250</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
