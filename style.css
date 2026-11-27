@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f1ea;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 850px;
+  width: 100%;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.clicker-section {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-right: 2px solid #eee;
+  padding-right: 20px;
+}
+
+h1 {
+  color: #5c3a21;
+  margin-bottom: 15px;
+}
+
+.stats {
+  margin-bottom: 30px;
+}
+
+.score {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d2691e;
+}
+
+.sub-stat {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+.cookie-btn {
+  font-size: 6rem;
+  background: #fff3e0;
+  border: 4px solid #e6a15c;
+  border-radius: 50%;
+  width: 170px;
+  height: 170px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  box-shadow: 0 6px 15px rgba(210, 105, 30, 0.2);
+}
+
+.cookie-btn:hover {
+  transform: scale(1.05);
+}
+
+.cookie-btn:active {
+  transform: scale(0.95);
+}
+
+.shop-section {
+  flex: 1.2;
+  min-width: 300px;
+}
+
+.shop-section h2 {
+  color: #5c3a21;
+  margin-bottom: 15px;
+}
+
+.shop-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.item-info h3 {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.item-info p {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 3px;
+}
+
+.owned {
+  font-weight: bold;
+  color: #5c3a21;
+}
+
+.buy-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.buy-btn:hover:not(:disabled) {
+  background-color: #43a047;
+}
+
+.buy-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+@media (max-width: 680px) {
+  .clicker-section {
+    border-right: none;
+    border-bottom: 2px solid #eee;
+    padding-right: 0;
+    padding-bottom: 25px;
+  }
+}
